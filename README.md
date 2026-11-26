@@ -11,9 +11,7 @@ diagnostics of conservation laws.
 
 ![Profiles of solution computed by the two schemes](figures/profiles.png)
 
-<div align="center">
 ![GIF animation of solution](figures/soliton.gif)
-<\div>
 
 ![Space-time evolution computed by the two schemes](figures/evolution.png)
 
